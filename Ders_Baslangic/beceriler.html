@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Mağaza | Kategoriler</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header class="site-header">
+<div class="ust">
+<a class="logo" href="index.html">Mini Mağaza<span>.</span>
+</a>
+<nav class="ana-menu">
+<a href="index.html">Ana Sayfa</a>
+<a href="hakkimda.html">Hakkımızda</a>
+<a href="projeler.html">Ürünler</a>
+<a href="beceriler.html" class="aktif" aria-current="page">Kategoriler</a>
+<a href="program.html">Kampanyalar</a>
+<a href="not.html">Sepet/Tutar Hesaplama</a>
+<a href="iletisim.html">İletişim</a>
+</nav>
+<button id="temaBtn">Tema değiştir</button>
+</div>
+</header>
+<main>
+<section class="sayfa-baslik">
+<p class="etiket">MİNİ MAĞAZA / KURUMSAL</p>
+<h1>Kategoriler</h1>
+</section>
+<section>
+<article class="panel">
+<p class="etiket">02 / Kategoriler</p>
+<h2>Ürün Kategorilerimiz</h2>
+<p>Mağazamızdaki mevcut ürün kategorilerini listeyebilir veya görmek istediğiniz yeni bir kategoriyi ekleyebilirsiniz.</p>
+<button id="beceriBtn">Kategorileri listele</button>
+<ul id="beceriListesi">
+</ul>
+<label for="yeniBeceri">Yeni kategori önerisi</label>
+<div class="satir">
+<input id="yeniBeceri" placeholder="Örn. Akıllı Ev Sistemleri"/>
+<button id="ekleBtn">Ekle</button>
+</div>
+</article>
+</section>
+</main>
+<footer class="site-altbilgi">© 2026 Mini Mağaza • HTML, CSS ve JavaScript ile tasarlandı.</footer>
+<script src="script.js">
+</script>
+<script src="beceriler.js">
+</script>
+</body>
+</html>

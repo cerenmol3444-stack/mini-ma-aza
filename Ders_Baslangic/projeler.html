@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Maaza | Ürünler</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header class="site-header">
+<div class="ust">
+<a class="logo" href="index.html">Mini Mağaza<span>.</span>
+</a>
+<nav class="ana-menu">
+<a href="index.html">Ana Sayfa</a>
+<a href="hakkimda.html">Hakkımızda</a>
+<a href="projeler.html" class="aktif" aria-current="page">Ürünler</a>
+<a href="beceriler.html">Kategoriler</a>
+<a href="program.html">Kampanyalar</a>
+<a href="not.html">Sepet/Tutar Hesaplama</a>
+<a href="iletisim.html">İletişim</a>
+</nav>
+<button id="temaBtn">Tema değiştir</button>
+</div>
+</header>
+<main>
+<section class="sayfa-baslik">
+<p class="etiket">MİNİ MAĞAZA / KATOLOG</p>
+<h1>Tüm Ürünlerimiz</h1>
+</section>
+<section id="projeler">
+<p class="etiket">01 / ÜRÜNLER</p>
+<div class="proje-grid">
+<article class="panel">
+<div class="kapak k1";>🎧</div>
+<div class="kart-icerik"><span class="rozet">TEKNOLOJİ</span>
+<h3>Bluetooth Kulaklık</h3>
+<p>Gürültü engelleme özellikli, 24 saat pil ömürlü Bluetooth kulaklık.</p>
+<p><strong>850 TL</strong></p>
+<button class="buton" onclıck="sepeteEkle('Kablosuz Kulaklık', 850)" style="margin-top:10px;cursor:pointer">Sepete Ekle</button>
+</div>
+</article>
+
+<article class="panel">
+<div class="kapak k2">⌚</div>
+<div class="kart-icerik"><span class="rozet">TEKNOLOJİ</span>
+<h3>Akıllı Spor Saati</h3>
+<p>Adımsayar ve nabız ölçer özellikli akıllı saat.</p>
+<p><strong>1200 TL</strong></p>
+<button class="buton" onclıck="sepeteEkle('Akıllı Spor Saati', 1200)" style="margin-top:10px;cursor:pointer">Sepete Ekle</button>
+</div>
+</article>
+
+<article class="panel">
+<div class="kapak k2">💡</div>
+<div class="kart-icerik"><span class="rozet">TEKNOLOJİ</span>
+<h3>Masa Lambası </h3>
+<p>Çalıima masanız için sıcak ışıklı, modern tasarımlı LED aydınlartma.</p>
+<p><strong>450 TL</strong></p>
+<button class="buton" onclıck="sepeteEkle('Masa Lambası', 450)" style="margin-top:10px;cursor:pointer">Sepete Ekle</button>
+</div>
+</article>
+
+<article class="panel">
+<div class="kapak k3">🔋</div>
+<div class="kart-icerik"><span class="rozet">TEKNOLOJİ</span>
+<h3>Powerbank</h3>
+<p>Hızlı şarj destekli taşınabilir batarya.</p>
+<p><strong>600 TL</strong></p>
+<button class="buton" onclıck="sepeteEkle('Powerbank', 600)" style="margin-top:10px;cursor:pointer">Sepete Ekle</button>
+</div>
+</article>
+</div>
+</section>
+<section id="galeri">
+    <p class="etiket">EV YAŞAM / DEKORASYON</p>
+    <h2>Fotoğraf galerisi</h2>
+    <div class="proje-grid">
+        <figure class="kart foto-kart">
+<img src="fotograflar/kulaklık.jpg" alt="kulaklık">
+<figcaption>Kulaklık <a href="https://www.a101.com.tr/elektronik/piranha-2223-bluetooth-kulaklik_p-25007646">Fotoğraf kaynağı</a>
+</figcaption>
+</figure>
+        <figure class="kart foto-kart">
+<img src="fotograflar/saat.jpg" alt="akıllı spor saati">
+<figcaption>Akıllı Spor Saati <a href="https://share.google/PwE52KxIw8HchdKXc">Fotoğraf kaynağı</a>
+</figcaption>
+</figure>
+        <figure class="kart foto-kart">
+<img src="fotograflar/masa lambası.jpg" alt="lamba">
+<figcaption>Masa Lambası <a href="https://share.google/8nLmi7cKRPwI1kZq5">Fotoğraf kaynağı</a>
+</figcaption>
+</figure>
+          <figure class="kart foto-kart">
+<img src="fotograflar/powerbank.jpg" alt="powerbank">
+<figcaption>Powerbank <a href="https://share.google/swMLs8mFfEl4WGcbO">Fotoğraf kaynağı</a>
+</figcaption>
+</figure>
+    </div>
+</section>
+</main>
+<footer class="site-altbilgi">© 2026 Mini Mağaza • HTML, CSS ve JavaScript ile tasarlandı.</footer>
+<script src="script.js">
+</script>
+<script src="projeler.js"></script>
+</body>
+</html>

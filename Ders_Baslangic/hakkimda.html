@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Mağaza | Hakkımızda</title>
+<link rel="stylesheet" href="style.css">
+<!-- 11. hafta: jQuery bağlantısını buraya ekleyin. -->
+</head>
+<body>
+<header class="site-header">
+<div class="ust">
+<a class="logo" href="index.html">Mini Mağaza<span>.</span>
+</a>
+<nav class="ana-menu">
+<a href="index.html">Ana Sayfa</a>
+<a href="hakkimda.html" class="aktif" aria-current="page">Hakkımızda</a>
+<a href="projeler.html">Ürünler</a>
+<a href="beceriler.html">Kategoriler</a>
+<a href="program.html">Kampanyalar</a>
+<a href="not.html">Sepet/Tutar Hesaplama</a>
+<a href="iletisim.html">İletişim</a>
+</nav>
+<button id="temaBtn">Tema değiştir</button>
+</div>
+</header>
+<main>
+<section class="sayfa-baslik">
+<p class="etiket">MİNİ MAĞAZA / KURUMSAL</p>
+<h1>Hakkımızda</h1>
+</section>
+<section class="iki-sutun">
+<article class="panel">
+<h2>Biz Kimiz?</h2>
+<p>Merhaba, Mini Mağaza ekibine hoş geldiniz.Teknoloji ve günlük yaşam ürünlerini en uygun fiyatlarla kullanıcılarla buluşturuyoruz.</p>
+<img src="fotograflar/vitrin.jpg" alt="Mini Mağaza vitrin çizimi" style="width:100%;max-width:420px">
+<h3>Ürün Gruplarımız</h3>
+<ul><li>Teknolojik Aksesuarlar</li><li>Kişisek Bakım ve Moda</li><li>Ev ve Yaşam Ürünleri</li>
+</ul>
+<p><em>Hedefimiz:</em> <strong>güvenilir</strong> ve hızlı alışveriş deneyimi sunmak.</p>
+</article>
+<article class="panel">
+<p class="etiket"> SIKÇA SORULANLAR</p>
+<h2>Mağaza ve Kargo Bilgileri</h2>
+<button aria-expanded="true" id="detayBtn">Detayı aç / kapat</button>
+<p id="detay">Saat 15.00'e kadar veilen tüm siparişler aynı gün kargoya teslim edilirve 500 TL üzeri alışverişlerdekargo ücretsidir.</p>
+<button id="vurguBtn">Bilgiyi vurgula</button>
+<p class="soluk">Sipariş ve iade süreçleri için İletişim sayfamızdan bize ulaşabilirsiniz.</p>
+</article>
+</section>
+</main>
+<footer class="site-altbilgi">© 2026 Mini Mağaza • HTML, CSS ve JavaScript ile tasarlandı.</footer>
+<script src="https://jquery.com"></script>
+<script src="script.js"></script>
+<script src="hakkimda.js"></script>
+</body>
+</html>
