@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Mağaza | Sepet/Tutar Hesaplama</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header class="site-header">
+<div class="ust">
+<a class="logo" href="index.html">Mini Mağaza<span>.</span>
+</a>
+<nav class="ana-menu">
+<a href="index.html">Ana Sayfa</a>
+<a href="hakkimda.html">Hakkımızda</a>
+<a href="projeler.html">Ürünler</a>
+<a href="beceriler.html">Kategoriler</a>
+<a href="program.html">Kampanyalar</a>
+<a href="not.html" class="aktif" aria-current="page">Sepet/Tutar Hesaplama</a>
+<a href="iletisim.html">İletişim</a>
+</nav>
+<button id="temaBtn">Tema değiştir</button>
+</div>
+</header>
+<main>
+<section class="sayfa-baslik">
+<p class="etiket">MİNİ MAĞAZA / KURUMSAL</p>
+<h1>Sepet / Tutar Hesaplama</h1>
+</section>
+<section>
+<article class="panel">
+    <p class="etiket">04 / SEPET HESAPLAMA</p>
+    <h2>Çoklu Ürün Sepet Hesaplayıcı</h2>
+    <p>Ürün seçip adet girerek sepetinize ekleyin (500 TL üzeri kargo ücretsiz).</p>
+    
+    <label for="urunSec">Ürün Seçin</label>
+    <select id="urunSec">
+        <option value="350">Kablosuz Kulaklık - 350 TL</option>
+        <option value="650">Akıllı Spor Saati - 650 TL</option>
+        <option value="220">Masa Lambası - 220 TL</option>
+        <option value="400">Powerbank - 400 TL</option>
+    </select>
+    
+    <label for="adet">Adet</label>
+    <input id="adet" min="1" value="1" type="number"/>
+    
+    <button id="ekleBtn">Sepete Ekle</button>
+    <button id="temizleBtn" type="button">Sepeti Temizle</button>
+
+    <h3>Sepetteki Ürünler:</h3>
+    <ul id="sepetListesi"></ul>
+    
+    <p aria-live="polite" id="sepetSonuc"><strong>Genel Toplam: 0.00 TL</strong></p>
+</article>
+</section>
+</main>
+<footer class="site-altbilgi">© 2026 Mini Mağaza • HTML, CSS ve JavaScript ile tasarlandı.</footer>
+<script src="script.js">
+</script>
+<script src="not.js">
+</script>
+</body>
+</html>

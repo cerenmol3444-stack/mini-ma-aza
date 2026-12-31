@@ -1,0 +1,5 @@
+kulaklık.jpg:https://www.a101.com.tr/elektronik/piranha-2223-bluetooth-kulaklik_p-25007646
+powerbank.jpg:https://share.google/swMLs8mFfEl4WGcbO
+masa lambası.jpg:https://share.google/8nLmi7cKRPwI1kZq5
+akıllı spor saati.jpg:https://share.google/PwE52KxIw8HchdKXc
+Kaynak: scikit-learn örnek görsel arşivi. Fotoğraflar eğitim amaçlı örnektir, çekildiği iddia edilmez.
